@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Random Profile — RandomUser.me</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <div class="card" id="profile-card" aria-live="polite">
+      <div class="card-left">
+        <div class="avatar-wrapper">
+          <img id="avatar" class="avatar" alt="User avatar" crossorigin="anonymous" />
+          <button id="refreshBtn" class="refresh-btn" title="Load another profile">⟳</button>
+        </div>
+      </div>
+
+      <div class="card-right">
+        <h1 id="name" class="name">Loading...</h1>
+        <p id="title" class="subtitle">Fetching user...</p>
+
+        <div id="infoGrid" class="info-grid"></div>
+
+        <div class="actions">
+          <a id="emailBtn" class="action" href="#">✉️ Email</a>
+          <a id="phoneBtn" class="action" href="#">📞 Call</a>
+          <a id="mapsBtn" class="action" href="#" target="_blank">📍 Maps</a>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <small>Built with ❤️ using <a href="https://randomuser.me/" target="_blank">RandomUser.me API</a></small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
